@@ -1,0 +1,506 @@
+/* =================================
+   GENERAL PAGE
+================================= */
+
+body {
+    background-color: #FFF5E5;
+    color: #34252A;
+    font-family: Georgia, serif;
+    margin: 0;
+}
+
+
+/* =================================
+   HEADER
+================================= */
+
+header {
+    background-color: #541526;
+    color: #FFF5E5;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 38px;
+    letter-spacing: 4px;
+    margin-bottom: 5px;
+}
+
+header h2 {
+    color: #D6B36B;
+    letter-spacing: 3px;
+}
+
+
+/* =================================
+   NAVIGATION
+================================= */
+
+nav {
+    margin-top: 30px;
+}
+
+nav a {
+    color: #FFF5E5;
+    text-decoration: none;
+    margin: 12px;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+nav a:hover {
+    color: #D6B36B;
+}
+
+
+/* =================================
+   HOME SECTION
+================================= */
+
+#home {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 40px;
+    padding: 70px 10%;
+    min-height: 480px;
+    overflow: hidden;
+}
+
+.intro {
+    flex: 1;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.intro h2 {
+    color: #800020;
+    font-size: 35px;
+}
+
+.portrait {
+    flex: 1;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.portrait img {
+    width: 320px;
+    height: 380px;
+    object-fit: cover;
+    border: 3px solid #C8A45D;
+    border-radius: 20px;
+}
+
+
+/* HOGWARTS CASTLE */
+
+.castle {
+    position: absolute;
+    left: -20px;
+    bottom: -5px;
+    width: 520px;
+    height: 300px;
+    object-fit: cover;
+    object-position: left bottom;
+    opacity: 0.75;
+    mix-blend-mode: multiply;
+    border: none;
+    border-radius: 0;
+
+    -webkit-mask-image: radial-gradient(
+        ellipse at 25% 75%,
+        black 25%,
+        rgba(0, 0, 0, 0.8) 45%,
+        transparent 85%
+    );
+
+    mask-image: radial-gradient(
+        ellipse at 25% 75%,
+        black 25%,
+        rgba(0, 0, 0, 0.8) 45%,
+        transparent 85%
+    );
+
+    z-index: 0;
+    pointer-events: none;
+}
+
+
+/* =================================
+   ABOUT SECTION
+================================= */
+
+#about {
+    position: relative;
+    overflow: hidden;
+    padding: 70px 15%;
+    text-align: center;
+    background-color: #F2E5D2;
+}
+
+#about h2 {
+    color: #800020;
+    font-size: 36px;
+    letter-spacing: 1px;
+}
+
+#about p {
+    max-width: 850px;
+    margin: 25px auto;
+    font-size: 18px;
+    line-height: 2;
+}
+
+#about h3 {
+    color: #800020;
+    letter-spacing: 3px;
+    margin-top: 35px;
+}
+
+#about b i {
+    color: #A87938;
+    font-size: 19px;
+}
+
+#about h2,
+#about p,
+#about h3,
+#about b {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* GRYFFINDOR LION */
+
+.lion {
+    position: absolute;
+    right: 10px;
+    top: 65px;
+    width: 250px;
+    height: auto;
+    opacity: 0.65;
+    mix-blend-mode: multiply;
+    border: none;
+    border-radius: 0;
+
+    -webkit-mask-image: radial-gradient(
+        ellipse at center,
+        black 35%,
+        rgba(0, 0, 0, 0.7) 60%,
+        transparent 95%
+    );
+
+    mask-image: radial-gradient(
+        ellipse at center,
+        black 35%,
+        rgba(0, 0, 0, 0.7) 60%,
+        transparent 95%
+    );
+
+    z-index: 0;
+    pointer-events: none;
+}
+
+
+/* =================================
+   HER CIRCLE / FRIENDS
+================================= */
+
+#friends {
+    background-color: #F2E5D2;
+    padding: 70px 8%;
+    text-align: center;
+}
+
+#friends h2 {
+    color: #800020;
+    font-size: 38px;
+}
+
+#friends p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.friend-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.friend-card {
+    background-color: #FFF5E5;
+    border: 1px solid #C8A45D;
+    border-radius: 12px;
+    padding: 15px;
+    width: 190px;
+    text-align: center;
+}
+
+.friend-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.friend-card h3 {
+    color: #800020;
+    font-size: 20px;
+}
+
+.friend-card p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+/* =================================
+   MAGIC SECTION
+================================= */
+
+#magic {
+    background-color: #FFF5E5;
+    padding: 70px 8%;
+    text-align: center;
+}
+
+#magic h2 {
+    color: #800020;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+#magic h3 {
+    color: #800020;
+    font-size: 23px;
+    margin-top: 30px;
+}
+
+#magic p {
+    color: #34252A;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* =================================
+   GALLERY SECTION
+================================= */
+
+#gallery {
+    background-color: #F7EBDD;
+    padding: 80px 6%;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    border-top: 3px solid #C8A45D;
+    border-bottom: 3px solid #C8A45D;
+}
+
+
+/* GALLERY BANNER */
+
+.gallery-banner {
+    display: inline-block;
+    background-color: #541526;
+    color: #D6B36B;
+    padding: 12px 30px;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 35px;
+}
+
+
+/* GALLERY HEADING */
+
+.gallery-heading {
+    margin-bottom: 45px;
+}
+
+.gallery-heading p:first-child {
+    color: #A87938;
+    letter-spacing: 4px;
+    font-size: 13px;
+}
+
+.gallery-heading h2 {
+    color: #800020;
+    font-size: 48px;
+    letter-spacing: 2px;
+    margin: 12px 0;
+}
+
+.gallery-heading p {
+    color: #34252A;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* GALLERY PHOTO LAYOUT */
+
+.gallery-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 45px;
+}
+
+
+/* INDIVIDUAL PHOTO FRAMES */
+
+.gallery-item {
+    width: 220px;
+    padding: 9px;
+    background-color: #FFF5E5;
+    border: 2px solid #C8A45D;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-8px);
+}
+
+.gallery-item img {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+
+/* PHOTO CAPTIONS */
+
+.gallery-item h3 {
+    background-color: #541526;
+    color: #D6B36B;
+    padding: 12px 5px;
+    margin: 12px 0 0;
+    font-size: 15px;
+    letter-spacing: 1px;
+    border-radius: 5px;
+}
+
+
+/* GALLERY FOOTER */
+
+.gallery-footer {
+    margin-top: 55px;
+    padding: 20px;
+    color: #800020;
+    border-top: 1px solid #C8A45D;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+
+/* =================================
+   MOBILE RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 700px) {
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    #home {
+        flex-direction: column;
+        padding: 50px 6%;
+    }
+
+    .portrait img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    #about {
+        padding: 50px 8%;
+    }
+
+    .lion {
+        width: 160px;
+    }
+
+    .gallery-item {
+        width: 200px;
+    }
+
+    .gallery-heading h2 {
+        font-size: 36px;
+    }
+}
+/* =================================
+   STORIES SECTION
+================================= */
+
+#stories {
+    background-color: #F2E5D2;
+    padding: 80px 12%;
+    text-align: center;
+}
+
+#stories > h2 {
+    color: #800020;
+    font-size: 42px;
+    letter-spacing: 2px;
+    margin: 15px 0;
+}
+
+#stories > p {
+    color: #34252A;
+    font-size: 17px;
+    line-height: 1.9;
+    max-width: 850px;
+    margin: 20px auto;
+}
+
+#stories h3 {
+    color: #800020;
+    font-size: 23px;
+    letter-spacing: 1px;
+    margin-top: 45px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #C8A45D;
+}
+
+@media (max-width: 700px) {
+    #stories {
+        padding: 50px 8%;
+    }
+
+    #stories > h2 {
+        font-size: 34px;
+    }
+}
+.story-kicker {
+    color: #A87938;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.story-flourish {
+    color: #C8A45D;
+    font-size: 25px;
+    margin: 12px 0;
+    letter-spacing: 3px;
+}
